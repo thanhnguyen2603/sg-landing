@@ -4,26 +4,20 @@ import { useEffect } from 'react';
 
 export default function DisableZoom() {
   useEffect(() => {
-    const handleKeydown = (e: KeyboardEvent) => {
-      // Block Ctrl/Cmd + (+, -, 0) for zoom
-      if ((e.ctrlKey || e.metaKey) && (e.key === '+' || e.key === '-' || e.key === '=' || e.key === '0')) {
-        e.preventDefault();
+    const applyZoom = () => {
+      if (window.innerWidth >= 1024) {
+        document.documentElement.style.zoom = '0.8';
+      } else {
+        document.documentElement.style.zoom = '1';
       }
     };
 
-    const handleWheel = (e: WheelEvent) => {
-      // Block Ctrl + scroll wheel zoom
-      if (e.ctrlKey) {
-        e.preventDefault();
-      }
-    };
-
-    document.addEventListener('keydown', handleKeydown);
-    document.addEventListener('wheel', handleWheel, { passive: false });
+    applyZoom();
+    window.addEventListener('resize', applyZoom);
 
     return () => {
-      document.removeEventListener('keydown', handleKeydown);
-      document.removeEventListener('wheel', handleWheel);
+      window.removeEventListener('resize', applyZoom);
+      document.documentElement.style.zoom = '1';
     };
   }, []);
 
