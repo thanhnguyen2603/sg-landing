@@ -6,7 +6,7 @@ export default function DisableZoom() {
   useEffect(() => {
     const applyZoom = () => {
       if (window.innerWidth >= 1024) {
-        document.documentElement.style.zoom = '0.7';
+        document.documentElement.style.zoom = '0.8';
       } else {
         document.documentElement.style.zoom = '';
       }

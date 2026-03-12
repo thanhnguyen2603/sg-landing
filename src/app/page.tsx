@@ -4,7 +4,7 @@ import RegistrationForm from '@/components/RegistrationForm';
 
 export default function Home() {
   return (
-    <main className="min-h-dvh lg:h-[143dvh] flex items-center justify-center p-3 md:p-6 lg:p-8 relative">
+    <main className="min-h-dvh lg:h-[125dvh] flex items-center justify-center p-3 md:p-6 lg:p-8 relative">
       {/* Background Image */}
       <div className="fixed inset-0 -z-10">
         <Image
@@ -17,7 +17,7 @@ export default function Home() {
         />
       </div>
       {/* Voucher Container */}
-      <div className="voucher-cutout animate-scale-in max-w-[1200px] w-full lg:max-h-[calc(143dvh-4rem)] bg-white rounded-2xl shadow-luxury lg:overflow-hidden flex flex-col lg:flex-row relative">
+      <div className="voucher-cutout animate-scale-in max-w-[1200px] w-full lg:max-h-[calc(125dvh-4rem)] bg-white rounded-2xl shadow-luxury lg:overflow-hidden flex flex-col lg:flex-row relative">
 
         {/* Left Side: Promo Image */}
         <div className="lg:w-[45%] relative bg-[#F5EDD6] flex items-center justify-center lg:min-h-0 animate-fade-in-left">

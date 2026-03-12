@@ -154,8 +154,7 @@ export default function RegistrationForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="btn-shimmer w-full bg-[#538c75] hover:bg-[#3d6b58] text-white font-semibold py-3.5 px-6 rounded-lg shadow-lg shadow-[#538c75]/20 hover:shadow-xl hover:shadow-[#538c75]/30 transition-all duration-300 transform hover:-translate-y-0.5 active:scale-[0.98] flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed"
-        style={{ animation: 'pulse-soft 2s infinite' }}
+        className="w-full bg-[#538c75] hover:bg-[#3d6b58] text-white font-semibold py-3.5 px-6 rounded-lg shadow-lg shadow-[#538c75]/20 transition-all active:scale-[0.98] flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed"
       >
         {isSubmitting ? (
           <>
